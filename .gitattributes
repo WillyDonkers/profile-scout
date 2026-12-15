@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.ttf binary
+*.woff2 binary
+fonts/* linguist-vendored
+static/art/* linguist-generated
+items.json linguist-generated
+measures.json linguist-generated

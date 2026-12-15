@@ -1,0 +1,11 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Content-Security-Policy: default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.discordapp.com https://*.anilist.co; connect-src 'self' blob: https://*.anilist.co https://cdn.discordapp.com; font-src 'self'; frame-ancestors 'none'; form-action 'none'
+  Cache-Control: public, no-cache, no-transform
+/art/*
+  Cache-Control: public, max-age=86400
+/items.json
+  Cache-Control: public, max-age=3600

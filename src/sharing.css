@@ -1,0 +1,436 @@
+#guestBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 24px;
+  background: #132d2a;
+  border-bottom: 1px solid #27524f;
+  font-size: 13px;
+  color: #c4deda;
+}
+#guestBar strong,
+#guestBar a {
+  color: var(--mint);
+  white-space: nowrap;
+}
+#guestBar strong {
+  margin-right: 14px;
+}
+#guestBar a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.libraryShare {
+  margin: 0 0 6px;
+}
+#dialog.shareDialog {
+  width: min(884px, 96vw);
+}
+.shareGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.shareControls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 4px 6px 4px 0;
+}
+.shareControls h3 {
+  font-size: 20px;
+  letter-spacing: -0.5px;
+}
+.shareControls p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #c4cecf;
+}
+.shareControls .shareFine,
+.shareControls small {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.shareControls .scopeCard {
+  display: flex;
+  align-items: start;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #354244;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #b8c6c6;
+  line-height: 1.5;
+  font-size: 13px;
+  font-weight: 420;
+}
+.shareControls .scopeCard:has(:checked) {
+  border-color: #68c4b3;
+  background: #1b302d;
+}
+.scopeCard strong {
+  display: block;
+  font-size: 14px;
+  color: var(--ink);
+  margin-bottom: 3px;
+}
+.scopeCard input {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  margin: 3px 0;
+  cursor: pointer;
+}
+.scopeCard:focus-within {
+  outline: 2px solid var(--mint);
+  outline-offset: 2px;
+}
+#expiresField {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--ink);
+}
+#expiresField select {
+  width: 134px;
+}
+#createdLink {
+  width: 100%;
+  height: 42px;
+  font-size: 14px;
+}
+#shareProgress {
+  text-align: center;
+}
+.shareSample {
+  padding: 19px 18px 22px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #101415;
+  min-width: 0;
+}
+.shareSample > small,
+.privacyIntro > span,
+.readyMark {
+  display: block;
+  letter-spacing: 1.65px;
+  font-size: 11px;
+  color: var(--mint);
+  font-weight: 700;
+}
+#recipient {
+  margin-top: 16px;
+  overflow-wrap: anywhere;
+}
+#recipient .chat {
+  container-type: inline-size;
+}
+#manageLink {
+  border: none;
+  background: transparent;
+  color: var(--mint);
+}
+.openPreview,
+.linkError a {
+  display: block;
+  font-weight: 550;
+  text-align: center;
+  margin: 4px 0 14px;
+  color: var(--mint);
+}
+#stopResult,
+#clearWorkshop,
+[data-stop] {
+  color: #ffb6b7;
+}
+.linkError {
+  background: var(--panel);
+  padding: 32px 26px;
+  width: min(440px, 94vw);
+  margin: auto;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  text-align: center;
+}
+.linkError h1 {
+  margin: 18px 0;
+  font-size: 22px;
+}
+.linkError p {
+  color: #bfccce;
+  margin: 8px 0;
+}
+.linkError a {
+  margin: 24px auto 0;
+}
+body.viewPrivacy :is(#peek, #search, .tools) {
+  display: none;
+}
+#privacyPage {
+  flex: 1;
+  overflow: auto;
+  min-height: 0;
+}
+.privacyShell {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: 46px 36px 72px;
+}
+.privacyIntro {
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 28px;
+}
+.privacyIntro h1 {
+  font-size: clamp(26px, 3vw, 38px);
+  font-weight: 660;
+  letter-spacing: -1.4px;
+  line-height: 1.28;
+  margin: 12px 0;
+  outline: none;
+}
+.privacyIntro p {
+  font-size: 16px;
+  line-height: 1.65;
+  max-width: 700px;
+}
+.privacyColumns {
+  display: grid;
+  gap: clamp(32px, 4vw, 70px);
+  grid-template-columns: minmax(0, 1.64fr) minmax(308px, 1fr);
+}
+.privacyColumns h2 {
+  font-size: 19px;
+  letter-spacing: -0.5px;
+  font-weight: 630;
+}
+.privacyText h2:not(:first-child) {
+  margin-top: 28px;
+}
+.privacyText p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 10px 0 14px;
+  color: #c0cbcc;
+}
+.privacyText strong {
+  color: var(--ink);
+}
+.privacyText small {
+  display: block;
+  margin-top: 28px;
+}
+.privacyAside section {
+  background: var(--panel);
+  border: 1px solid #30383a;
+  border-radius: 16px;
+  padding: 22px;
+  margin-bottom: 16px;
+}
+.privacyAside p {
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 10px 0 16px;
+  color: #b4c0c3;
+}
+#linkCount {
+  color: var(--mint);
+}
+.noLinks,
+.sharedItem {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin-top: 16px;
+  font-size: 13px;
+}
+.noLinks,
+.sharedItem small {
+  color: var(--muted);
+}
+.sharedItem small {
+  display: block;
+  margin: 4px 0 12px;
+  font-size: 12px;
+}
+.sharedItem button {
+  flex: 1;
+}
+#localControls button {
+  width: 100%;
+  margin-top: 8px;
+}
+@media (max-width: 1320px) {
+  #top #share {
+    font-size: 0;
+    gap: 0;
+  }
+  #top nav {
+    gap: 14px;
+  }
+  #top .tools {
+    gap: 6px;
+  }
+}
+@media (min-width: 801px) and (max-width: 940px) {
+  #top #export {
+    font-size: 0;
+    gap: 0;
+  }
+  #top .tools button {
+    padding-inline: 8px;
+  }
+}
+@media (max-width: 800px) {
+  .privacyShell {
+    padding: 22px 18px 46px;
+  }
+  .privacyIntro {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+  }
+  .privacyIntro p {
+    font-size: 14px;
+  }
+  .privacyColumns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .privacyAside {
+    grid-row: 1;
+  }
+  .privacyAside section {
+    padding: 16px;
+  }
+  #guestBar {
+    font-size: 12px;
+    padding: 7px 14px;
+  }
+  #guestBar span {
+    display: block;
+  }
+  #dialog.shareDialog #body {
+    padding: 14px;
+  }
+  .shareGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .shareControls {
+    padding: 0;
+  }
+  .shareSample {
+    grid-row: 2;
+  }
+  .shareSample #recipient {
+    margin-inline: auto;
+    max-width: 400px;
+  }
+}
+@media (max-width: 510px) {
+  #top #export {
+    font-size: 0;
+    gap: 0;
+  }
+  #top .tools button {
+    padding-inline: 8px;
+  }
+}
+@media (max-width: 390px) {
+  #top #brand strong {
+    display: none;
+  }
+  #top nav {
+    gap: 6px;
+  }
+  #top nav button {
+    font-size: 13px;
+  }
+}
+
+#accountNotice {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 4px 16px 4px 24px;
+  background: #142725;
+  border-bottom: 1px solid #254340;
+}
+#accountNotice p {
+  margin: 0;
+  color: #c2d6d3;
+  line-height: 1.48;
+  font-size: 13px;
+}
+#accountNotice strong,
+#accountNotice > span {
+  color: var(--mint);
+}
+#accountNotice strong {
+  font-weight: 650;
+  margin-right: 5px;
+}
+#hideNotice {
+  min-width: 32px;
+  min-height: 32px;
+  margin-left: auto;
+  padding: 6px;
+  border: none;
+  background: transparent;
+  color: #bbd0ce;
+}
+#hideNotice:hover {
+  background: #23413c;
+}
+#hideNotice svg {
+  width: 16px;
+  height: 16px;
+}
+#studio .safetyHint {
+  margin: -6px 0 16px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.shareControls .shareFine strong {
+  color: var(--ink);
+  font-weight: 610;
+}
+.projectLinks a {
+  display: block;
+  margin-top: 12px;
+}
+.viewPrivacy #accountNotice {
+  display: none;
+}
+@media (max-width: 800px) {
+  #accountNotice {
+    padding: 8px 7px 8px 13px;
+    gap: 8px;
+    align-items: start;
+  }
+  #accountNotice p {
+    font-size: 12px;
+  }
+  #accountNotice > span {
+    margin-top: 1px;
+  }
+  #hideNotice {
+    margin-top: -4px;
+  }
+}
+@media (max-height: 480px) {
+  #accountNotice {
+    padding-block: 2px;
+    min-height: 32px;
+  }
+  #accountNotice p {
+    font-size: 11px;
+  }
+}

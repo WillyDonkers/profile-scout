@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security concern privately
+    url: https://github.com/WillyDonkers/profile-scout/security/advisories/new
+    about: Use a private report for security issues or unintended access to data.
+  - name: Privacy and account safety
+    url: https://scout.donkers.cc/#privacy
+    about: Review how data is handled and manage your shared links.

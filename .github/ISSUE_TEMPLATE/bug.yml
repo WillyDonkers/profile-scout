@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a problem with the editor, preview, sharing or export.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Remove private details from screenshots. Never include account credentials, shared look links or exported profiles.
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: Use the starter artwork if possible.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and operating system
+      placeholder: Chrome on Windows 11

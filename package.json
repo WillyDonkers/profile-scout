@@ -1,0 +1,52 @@
+{
+  "name": "profile-scout",
+  "version": "0.1.0",
+  "description": "Design and preview Discord profiles in your browser.",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "wrangler dev --ip 127.0.0.1 --port 8789 --local",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/starter-test.mjs && node tests/qa.mjs && node tests/advanced.mjs && node tests/workflows.mjs && node tests/share-test.mjs && node tests/tour-test.mjs",
+    "check": "npm run format:check && npm run build && npm test && wrangler deploy --dry-run",
+    "predev": "node scripts/local.mjs && npm run build",
+    "format:check": "prettier --check \"src/**/*.{js,css}\" \"tests/*.mjs\" \"scripts/*.mjs\" \"*.mjs\" links-worker.js"
+  },
+  "keywords": [
+    "discord",
+    "profile",
+    "avatar",
+    "gif",
+    "cloudflare-workers"
+  ],
+  "type": "module",
+  "dependencies": {
+    "@dicebear/adventurer": "9.4.3",
+    "@dicebear/bottts": "9.4.3",
+    "@dicebear/core": "9.4.3",
+    "@dicebear/lorelei": "9.4.3",
+    "@dicebear/notionists": "9.4.3",
+    "@dicebear/pixel-art": "9.4.3",
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource/zilla-slab": "5.3.1",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "gifenc": "1.0.3",
+    "lucide": "1.91.0"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "playwright-core": "1.66.0",
+    "prettier": "3.10.3",
+    "wrangler": "4.173.1"
+  },
+  "private": true,
+  "homepage": "https://scout.donkers.cc/",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WillyDonkers/profile-scout.git"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}

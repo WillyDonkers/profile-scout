@@ -1,0 +1,86 @@
+<svg width="1024" height="1024" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+<title>Moonwatch</title>
+<defs>
+ <radialGradient id="sky" cx=".51" cy=".4" r=".62">
+  <stop stop-color="#bae8d3"/><stop offset=".45" stop-color="#62ccc0"/><stop offset=".78" stop-color="#246a80"/><stop offset="1" stop-color="#0e253e"/>
+ </radialGradient>
+ <linearGradient id="moon" x2=".36" y2="1">
+  <stop stop-color="#fff4c3"/><stop offset=".4" stop-color="#f9f3d5"/><stop offset="1" stop-color="#81d9cd"/>
+ </linearGradient>
+ <linearGradient id="fur" x1=".05" y1=".04" x2=".77" y2=".92">
+  <stop stop-color="#255368"/><stop offset=".27" stop-color="#132f49"/><stop offset=".57" stop-color="#0b1b33"/><stop offset="1" stop-color="#080f24"/>
+ </linearGradient>
+ <linearGradient id="rim" x2=".35" y2=".99">
+  <stop stop-color="#fee5a5"/><stop offset=".4" stop-color="#86f0dd"/><stop offset="1" stop-color="#247894"/>
+ </linearGradient>
+ <linearGradient id="gold" x1=".1" y1=".1" x2=".54" y2=".98">
+  <stop stop-color="#e77b36"/><stop offset=".42" stop-color="#ffc859"/><stop offset=".85" stop-color="#fff7b9"/><stop offset="1" stop-color="#fffdec"/>
+ </linearGradient>
+ <linearGradient id="inner" x2=".5" y2="1"><stop stop-color="#faaf87"/><stop offset=".8" stop-color="#78445e"/><stop offset="1" stop-color="#322745"/></linearGradient>
+ <linearGradient id="coat" x2=".7" y2=".8"><stop stop-color="#2c7581"/><stop offset=".5" stop-color="#0d2a42"/><stop offset="1" stop-color="#071125"/></linearGradient>
+ <path id="star" d="M0 -15 Q2 -2 11 0 Q2 2 0 15 Q-2 2 -11 0 Q-2 -2 0 -15"/>
+ <g id="eye">
+  <path d="M-43 -6 Q-39 -46 -3 -47 Q41 -47 44 1 Q44 39 9 45 Q-30 47 -40 16 L-54 1 L-43 5Z" fill="#060c19"/>
+  <ellipse cy="2" rx="38" ry="40" fill="url(#gold)"/>
+  <path d="M-38 1 Q-33 -40 4 -38 Q32 -34 37 -3 Q11 -23 -38 1" fill="#c56631" opacity=".55"/>
+  <ellipse cx="8" cy="-5" rx="25" ry="32" fill="#081125"/>
+  <ellipse cx="9" cy="-13" rx="20" ry="18" fill="#162942"/>
+  <circle cx="18" cy="-20" r="9.7" fill="#fffdf0"/>
+  <circle cx="-4" cy="-11" r="3.7" fill="white"/>
+  <path d="M-30 12 Q-23 36 3 37 Q-15 30 -19 19Z" fill="#fffddc"/>
+  <path d="M-31 33 Q-13 50 14 46 Q-11 57 -31 33" fill="#376373"/>
+ </g>
+</defs>
+<path fill="url(#sky)" d="M0 0H512V512H0z"/>
+<circle cx="258" cy="232" r="197" fill="#fff0b0" opacity=".12"/>
+<circle cx="258" cy="232" r="178" fill="url(#moon)"/>
+<g fill="#e2ffee" opacity=".74">
+ <path d="M0 226Q54 201 87 217L178 222L0 247Z M342 174Q396 155 422 161Q467 138 512 143L512 166Z M0 298L210 271L139 303Z M332 325L512 275L512 302Z" opacity=".43"/>
+ <circle cx="430" cy="110" r="2"/><circle cx="374" cy="54" r="3"/><circle cx="116" cy="59" r="2"/>
+ <circle cx="66" cy="194" r="4"/><circle cx="434" cy="333" r="3"/><circle cx="29" cy="307" r="3"/>
+ <circle cx="408" cy="81" r="1.5"/><circle cx="453" cy="170" r="2"/><circle cx="85" cy="336" r="2"/>
+ <circle cx="178" cy="398" r="4"/><circle cx="27" cy="240" r="2"/><circle cx="419" cy="385" r="4"/>
+</g>
+<g fill="#fff9cf">
+ <use href="#star" transform="translate(67 152) scale(.85)"/>
+ <use href="#star" transform="translate(460 213) scale(1.45)"/>
+ <use href="#star" transform="translate(91 364) scale(1.16)"/>
+ <use href="#star" transform="translate(415 366) scale(.58)"/>
+ <use href="#star" transform="translate(39 265) scale(.58)"/>
+</g>
+<!-- Shoulder silhouette and a scattering of backlit tufts. -->
+<path fill="url(#coat)" d="M55 512Q75 461 134 427L108 431Q160 401 171 368L155 370L207 316L341 310L349 379Q353 405 379 434L366 426Q398 459 409 512Z"/>
+<path fill="#4ac3bf" d="M69 491Q88 455 134 427L108 431Q156 401 169 374L194 363Q169 398 137 420L160 414Q113 442 69 491"/>
+<path fill="#19435c" d="M109 512L196 429L165 467L235 419L179 490L219 469L207 512Z"/>
+<path fill="#122941" d="M287 512L331 435L329 467L345 446L381 512Z"/>
+<path d="M156 371Q239 435 351 382L355 400Q249 458 151 390Z" fill="#1c99a2"/>
+<path d="M155 380Q238 441 354 392" stroke="#91e1c8" stroke-width="4" fill="none"/>
+<path d="M154 387Q242 448 356 400" stroke="#ffc575" stroke-width="4" fill="none"/>
+<path d="M278 425L277 443" stroke="#e9944f" stroke-width="9"/>
+<path d="M278 424Q283 447 303 453Q284 460 278 484Q271 460 251 453Q271 446 278 424" fill="url(#gold)"/>
+<!-- Ears and head form a single dark silhouette against the moon. -->
+<path d="M141 223Q112 185 108 94Q112 83 141 92Q187 105 228 140Q242 129 267 126L255 118Q269 116 285 123Q301 86 351 60Q364 53 367 72Q379 108 372 170Q399 191 400 249Q400 261 413 272L396 268Q404 288 419 292Q402 305 391 303Q391 331 359 353L372 351Q319 400 242 390L254 402Q199 402 177 377Q151 376 128 348L99 345L119 333Q98 326 89 311Q107 312 121 297L103 293Q122 284 123 257Q126 237 141 223" fill="url(#fur)"/>
+<path fill="url(#inner)" d="M135 191Q119 142 121 107Q155 110 206 153Q164 166 135 191M309 127Q338 87 354 83Q361 104 356 154Z"/>
+<path fill="#211e36" d="M127 125Q148 148 151 173L155 154L180 173L143 205Z M330 126L347 104L343 126L358 112L357 166Z"/>
+<path fill="url(#rim)" d="M350 61Q363 54 367 71Q378 114 372 170Q359 154 343 146L361 151Q366 119 358 69Q311 94 286 125Q304 84 350 61M108 94Q112 83 141 92Q182 103 228 140L207 139Q160 106 116 98Q112 161 139 216Q107 156 108 94"/>
+<path fill="#325a70" d="M136 211L125 175L150 187L149 178L163 184L180 167L158 210Z M325 151L362 134L344 155L362 157L361 172Z"/>
+<path fill="#0f2138" d="M125 292Q131 220 175 182L168 201Q210 151 265 152L253 169Q307 151 330 177L307 176L361 197L319 259L256 304Z"/>
+<path fill="#244760" d="M131 250Q140 199 196 164L179 185Q215 158 248 152L224 171Q172 182 131 250 M134 257L173 222L158 249L172 240L144 271Z"/>
+<path fill="#396b7a" d="M221 151Q235 138 265 134L249 145Q272 136 295 143L257 149L266 143Z"/>
+<path fill="#65bebe" d="M120 297Q124 253 139 231L136 249Q151 221 169 211Q136 251 135 278L144 271L129 299L150 290Q132 315 107 316L119 326L93 313Z"/>
+<path fill="#2c5368" d="M118 332L149 315L141 337L167 325L155 348L190 340L166 359Q196 377 225 380L195 381Q153 373 126 345L104 344Z"/>
+<path fill="#63989c" d="M372 169Q399 191 400 250L392 238Q388 199 372 169M393 266L414 291L394 286L384 316L384 281Z"/>
+<path fill="#1b354d" d="M279 293Q299 272 317 275Q336 270 349 283L339 309L329 303L317 313L299 309Z"/>
+<path fill="#233e55" d="M260 353Q293 367 325 341Q312 363 269 374L282 367Z"/>
+<path fill="#3a7583" d="M187 226Q195 198 225 195L217 200L237 201Q203 204 187 226M321 187Q346 168 372 184L358 180L368 189Q347 179 321 187"/>
+<use href="#eye" transform="translate(232 253) rotate(-10) scale(1.13)"/>
+<use href="#eye" transform="translate(356 231) rotate(-10) scale(.85 .99)"/>
+<path d="M302 276Q313 270 328 271Q331 277 318 286Q314 288 302 276" fill="#ef9c89"/>
+<path d="M306 275L320 273" stroke="#ffddab" stroke-width="3" stroke-linecap="round"/>
+<path d="M317 284L318 294Q305 307 292 300M318 294Q331 302 338 293" stroke="#040a16" stroke-width="5" fill="none" stroke-linecap="round"/>
+<g fill="none" stroke="#a5e4d8" stroke-linecap="round" stroke-width="2.7" opacity=".8">
+ <path d="M244 307Q154 277 59 288 M241 317Q161 305 75 336 M244 327Q177 338 127 373 M363 287Q411 253 471 244 M363 297Q417 278 472 285"/>
+</g>
+<g fill="#72b2b6"><circle cx="267" cy="309" r="3"/><circle cx="282" cy="316" r="2"/><circle cx="260" cy="318" r="1.8"/><circle cx="352" cy="301" r="2.4"/></g>
+<path fill="#ffdb8b" d="M283 160Q282 175 298 178Q283 182 282 197Q279 183 266 181Q280 176 283 160"/>
+</svg>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Profile Scout · Discord profile studio</title>
+<meta name="description" content="Find artwork, try Discord decorations, crop avatars and banners, compare three profiles and export your look. No sign-in needed.">
+<meta name="theme-color" content="#85e3d1">
+<link rel="canonical" href="https://scout.donkers.cc/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Profile Scout">
+<meta property="og:title" content="Design your Discord profile">
+<meta property="og:description" content="Find artwork, animate your avatar and banner, and try Discord cosmetics. Compare three looks side by side and export your favorite.">
+<meta property="og:url" content="https://scout.donkers.cc/">
+<meta property="og:image" content="https://scout.donkers.cc/preview-v3.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A black cat with gold eyes against a moonlit skyline, shown in a Discord profile and at three avatar sizes.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://scout.donkers.cc/preview-v3.png">
+<link rel="icon" href="/focus.svg"><link rel="stylesheet" href="/app.css">
+<link rel="preload" href="/inter.woff2" as="font" type="font/woff2" crossorigin>
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header id="top">
+ <button id="brand" title="Starter gallery"><img alt="" width="33" height="33" src="/focus.svg"><strong>Profile Scout</strong></button>
+ <nav aria-label="Workspace"><button data-tab="art" aria-pressed="true">Find artwork</button><button data-tab="studio">Studio</button><button data-tab="library">Library</button><button id="privacyTab" aria-pressed="false">Privacy</button></nav>
+ <form id="search" role="search"><button aria-label="Search artwork" title="Search" data-icon="Search"></button><datalist id="recentSearch"></datalist><input list="recentSearch" id="term" type="search" placeholder="Search characters, scenes or moods" maxlength="80" autocomplete="off" aria-label="Search artwork"><kbd>/</kbd></form>
+ <div class="tools"><button class="subtle" id="upload" aria-label="Add image" title="Add image" data-icon="Upload">Add image</button><button title="Tools and shortcuts (Ctrl K)" aria-label="Tools and shortcuts" id="tools" data-icon="SlidersHorizontal"></button><button aria-label="Help and privacy" title="Help and privacy" id="help" data-icon="CircleHelp"></button><button class="subtle" id="share" aria-label="Share look" title="Share look" data-icon="Share2">Share</button><button class="primary" id="export" aria-label="Export" title="Export" data-icon="Download">Export</button></div>
+</header>
+<div id="accountNotice" role="note" aria-label="Account safety">
+ <span data-icon="ShieldCheck"></span>
+ <p><strong>No sign-in required.</strong> Profile Scout never logs in to your accounts. Never share passwords, login codes or account tokens.</p>
+ <button id="hideNotice" data-icon="X" aria-label="Dismiss account safety notice" title="Dismiss"></button>
+</div>
+<section id="privacyPage" hidden aria-labelledby="privacyHeading">
+ <div class="privacyShell">
+  <header class="privacyIntro">
+   <span>PROFILE SCOUT &nbsp; / &nbsp; PRIVACY</span>
+   <h1 id="privacyHeading" tabindex="-1">Your work and your data</h1>
+   <p>Design a profile without signing in. Your drafts and uploads stay in this browser. Creating a share link sends one encrypted snapshot to Profile Scout.</p>
+  </header>
+  <div class="privacyColumns">
+   <div class="privacyText">
+    <h2>Account safety</h2>
+    <p>Profile Scout is an independent preview tool. It never signs in to Discord or any other account, asks you to authorize an app or makes profile changes for you. Names and usernames are editable preview text. You can use made-up details.</p>
+    <p><strong>Never enter or share passwords, one-time codes, recovery codes, tokens, session cookies or sign-in QR codes.</strong> Check screenshots for sensitive details before you add them. Treat text in other people’s profiles as user content, even when it looks like an official message.</p>
+    <p>If a shared look asks you to sign in or verify an account, close it. For account settings, open the official app yourself.</p>
+    <h2>In your browser</h2>
+    <p>Profile Scout stores drafts, edits, preferences, tour progress, saved looks, pins and favorites in local storage. IndexedDB holds uploaded artwork, recent selections, saved images and rendered GIFs. Cropping, rendering, screenshot alignment and ZIP processing run on your device.</p>
+    <p>Viewed-image history stores identifiers for up to 4,000 images. Optional recent searches are kept in memory until reload. Private browsing, browser limits, or clearing site data can remove local work. Export important looks first.</p>
+    <h2>When you share</h2>
+    <p><strong>Style only</strong> shares artwork, colors, name styling and cosmetic choices. <strong>Full profile</strong> adds the fields you see in Studio, including your name, username, pronouns, bio, status, tag, member date and chat sample. Artwork can contain visible text. Public credits and source links may be included.</p>
+    <p>Each link opens a temporary Studio. Its edits, imports and renders stay in memory unless you deliberately save a copy, export, or create a new link. Saving a copy adds a Library entry and leaves both drafts untouched.</p>
+    <p>Your browser encrypts the snapshot with a new key. The key travels in the link after <strong>#</strong>. Anyone with the complete link can read and reshare the look, including services you paste it into. The link may remain in browser history and clipboard tools. The public link preview uses the site example.</p>
+    <p>Cloudflare hosts the encrypted snapshot, expiration time and a verification hash for revocation. Links expire after 1 hour, 24 hours or 7 days. Expiry or revocation blocks new opens and deletes the active snapshot. <a href="https://developers.cloudflare.com/durable-objects/api/sqlite-storage-api/#point-in-time-recovery-pitr" target="_blank" rel="noreferrer">Cloudflare recovery storage</a> may retain encrypted data for up to 30 days. Already opened tabs, downloads and saved copies remain available.</p>
+    <h2>Search and connections</h2>
+    <p>Searches send your query to selected artwork providers. Safebooru, Wallhaven, Genshin DB, Konachan, MangaDex and Openverse run through Profile Scout. AniList receives queries directly. Search results can be cached for five minutes and public images for one hour. These requests never include your draft.</p>
+    <p>Discord’s CDN serves default avatars and cosmetics. AniList also serves artwork directly. Cloudflare and image providers can receive connection details such as IP address, request time and browser information. Profile Scout uses rate limits to protect the service. The app has no advertising trackers or analytics scripts.</p>
+    <p>Pinterest is an optional external link. It receives the query when you follow that link. Sign-in stays on Pinterest. Profile Scout never asks for Discord credentials and cannot update your Discord profile.</p>
+    <h2>Downloads and removal</h2>
+    <p>ZIPs are ordinary files. Personal ZIPs include your profile text. Revoking a link or clearing this browser cannot remove copies elsewhere.</p>
+    <small>Updated December 15, 2026</small>
+   </div>
+   <div class="privacyAside">
+    <section id="linkList">
+     <div class="row spread"><h2>My links</h2><small id="linkCount"></small></div>
+     <p>This browser keeps the complete link and a separate key to revoke access. Expired entries are removed when you next manage links. Revoke active links before clearing site data.</p>
+     <div id="myLinks"></div>
+    </section>
+    <section id="localControls">
+     <h2>Browser controls</h2>
+     <p>Choose search sources, adjust history or remove local data on this device.</p>
+     <button id="privacySources">Sources and history</button>
+     <button id="eraseHistory">Clear seen history</button>
+     <button id="clearWorkshop">Clear workshop data</button>
+    </section>
+    <section class="projectLinks">
+     <h2>Project information</h2>
+     <a href="https://github.com/WillyDonkers/profile-scout" target="_blank" rel="noopener noreferrer">Profile Scout on GitHub ↗</a>
+     <a href="https://github.com/WillyDonkers/profile-scout/security/policy" target="_blank" rel="noopener noreferrer">Report a security concern ↗</a>
+    </section>
+    <section id="guestPrivacy" hidden>
+     <h2>Temporary Studio</h2>
+     <p>You can edit this look without changing your drafts. Use Save a copy before leaving to keep your version.</p>
+     <a href="/#privacy" target="_blank" rel="noopener noreferrer">Manage my links and browser data ↗</a>
+    </section>
+   </div>
+  </div>
+ </div>
+</section>
+<div id="guestBar" hidden><div><strong>Shared look</strong><span id="guestInfo">Opening a temporary Studio…</span></div><a href="/" id="leaveGuest">Exit preview</a></div>
+<main>
+ <section id="work">
+  <div id="discover">
+   <div id="filters">
+    <div class="seg"><button data-kind="avatar" aria-pressed="true">Avatars</button><button data-kind="banner">Banners</button></div>
+    <select id="source" aria-label="Artwork source"><option value="all">All sources</option><option value="fan">Anime &amp; fanart</option><option value="wide">Wallpapers</option><option value="custom">Custom sources</option><option value="safebooru">Safebooru</option><option value="wallhaven">Wallhaven</option><option value="genshin">Genshin DB</option><option value="anilist">AniList</option><option value="konachan">Konachan</option><option value="mangadex">MangaDex</option><option value="openverse">Openverse</option></select>
+    <select id="sort" aria-label="Sort results"><option>Best fit</option><option>As found</option><option>Largest</option><option>Match colors</option><option>Motion ideas</option><option>Quiet palette</option></select>
+    <label class="tick"><input type="checkbox" id="hideSeen">Hide seen</label>
+    <span class="spacer"></span><button id="onlyHeart" title="Saved artwork" aria-label="Saved artwork" aria-pressed="false" data-icon="Heart"></button>
+    <div class="density"><span data-icon="Grid3x3"></span><input id="scale" type="range" min="115" max="285" value="181" step="5" title="Thumbnail size" aria-label="Thumbnail size"><span data-icon="LayoutGrid"></span></div>
+    <button id="circles" title="Circular thumbnails" aria-label="Circular thumbnails" aria-pressed="false" data-icon="Circle"></button>
+   </div>
+   <div class="context"><h1 id="heading">Starter collection</h1><span id="count"></span><label id="focusLabel" class="tick" hidden><input type="checkbox" id="focusResults" checked>Character art</label><span class="spacer"></span><button id="startOver">All starters</button><button id="pause" hidden>Pause loading</button><button id="layout" aria-pressed="false">List</button><button id="sourceInfo" data-icon="Info">Sources</button></div>
+   <div id="scroll"><div id="grid"></div><div id="loading"></div><button hidden id="more">Load more</button></div>
+   <div class="artFoot"><a id="pinterest" hidden rel="noopener noreferrer" target="_blank">Pinterest ↗</a><span id="tip">Choose an image to preview it here.</span><button id="credit" data-icon="ExternalLink">Artwork info</button></div>
+  </div>
+  <div id="studio" hidden></div>
+  <div id="library" hidden></div>
+ </section>
+ <aside>
+  <div class="sidehead"><h2>Live preview</h2><span class="spacer"></span><button data-act="undo" data-icon="Undo2" title="Undo" aria-label="Undo"></button><button data-act="redo" data-icon="Redo2" title="Redo" aria-label="Redo"></button><button data-act="expand" data-icon="Maximize2" title="Expand preview" aria-label="Expand preview"></button></div>
+  <div id="scrollSide">
+    <div id="mock"></div>
+    <div class="first" hidden><button id="examples">Try a complete look</button><button id="defaults">Default avatars</button></div>
+    <div class="sectionTitle"><span>At a glance</span><button data-act="square" aria-pressed="false">Square</button></div>
+    <div id="sizes"></div>
+    <div id="chat"></div>
+  </div>
+  <div class="base">
+    <div class="decoration"><button id="browse"><small>Decoration</small><strong id="decotitle"></strong><span data-icon="ChevronDown"></span></button><button id="toggle" aria-label="Show decoration" title="Show decoration"></button></div>
+    <div class="line"><span id="quality" role="status"></span><button id="imageDetails" aria-label="View artwork details" title="Artwork info" data-icon="Info"></button><button id="retry" hidden>Retry</button><button id="check" data-icon="ScanLine">Check look</button></div>
+    <div class="row" id="crops"><button id="auto" data-icon="ScanFace">Auto crop</button><button id="edit" data-icon="Crop">Edit crop</button><button data-act="resetCrop" title="Reset crop" aria-label="Reset crop" data-icon="RotateCcw"></button></div>
+    <div id="dock"></div>
+    <button class="primary" id="commit">Use in Studio<span data-icon="ArrowRight"></span></button>
+  </div>
+ </aside>
+</main>
+<button id="peek" class="primary" data-icon="PanelRight">Live preview</button>
+<input type="file" id="file" hidden multiple accept="image/png,image/jpeg,image/gif,image/webp,.zip">
+<input id="zipFile" type="file" accept=".zip" hidden><dialog id="dialog"><div id="modalHead"><h2></h2><button id="dismiss" aria-label="Close" data-icon="X"></button></div><div id="body"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>Profile Scout needs JavaScript to store and preview your artwork in this browser.</noscript>
+</body>
+</html>

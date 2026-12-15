@@ -1,0 +1,17 @@
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+.secrets*
+dist/
+qa/
+coverage/
+*.log
+*.local
+*.pem
+*.key
+*.p12
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
