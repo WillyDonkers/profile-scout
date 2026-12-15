@@ -22,7 +22,7 @@
   "dependencies": {
     "@dicebear/adventurer": "9.4.3",
     "@dicebear/bottts": "9.4.3",
-    "@dicebear/core": "9.4.3",
+    "@dicebear/core": "11.2.0",
     "@dicebear/lorelei": "9.4.3",
     "@dicebear/notionists": "9.4.3",
     "@dicebear/pixel-art": "9.4.3",
