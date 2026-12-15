@@ -19,6 +19,8 @@ Profile Scout is a browser-based workshop for Discord profiles. Pair an avatar w
 > [!IMPORTANT]
 > **No sign-in required.** Profile Scout never logs in to your accounts or changes your Discord profile. Never share passwords, verification codes, tokens or session cookies. [Account safety](SECURITY.md)
 
+[VirusTotal homepage report](https://www.virustotal.com/gui/url/360d43e1a22aea8f71414e0655d19c552460d9cad2f968ff57d289633b1ba048/detection) · [December 15 scan and vendor warning](SECURITY.md#homepage-scan)
+
 ## Quick start
 
 1. **Choose artwork.** Pick a starter, search the available sources or add an image from your device. Switch between Avatars and Banners to build a pair.

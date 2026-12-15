@@ -6,6 +6,8 @@ updates:
       interval: monthly
     open-pull-requests-limit: 3
     groups:
+      dicebear:
+        patterns: ["@dicebear/*"]
       compatible:
         update-types: [minor, patch]
   - package-ecosystem: github-actions
