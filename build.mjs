@@ -6,6 +6,7 @@ if (!fs.existsSync('static/starters.json') || process.argv.includes('--art'))
 fs.mkdirSync('dist', { recursive: true });
 for (const file of [
   'index.html',
+  'companion-privacy.html',
   '_headers',
   'focus.svg',
   'preview-v3.png',
@@ -104,7 +105,7 @@ for (const n of fs.readdirSync('dist/art')) {
 }
 for (const file of fs.readdirSync('dist')) {
   if (
-    !/^(?:index\.html|_headers|focus\.svg|starters\.json|MDI-LICENSE\.txt|art|items\.json|encode\.js|preview-v[23]\.png|app\.(?:js|css)|[a-z-]+\.(?:txt|woff2|ttf))$/.test(
+    !/^(?:index\.html|companion-privacy\.html|_headers|focus\.svg|starters\.json|MDI-LICENSE\.txt|art|items\.json|encode\.js|preview-v[23]\.png|app\.(?:js|css)|[a-z-]+\.(?:txt|woff2|ttf))$/.test(
       file,
     )
   )

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Companion Privacy Policy · Profile Scout</title>
+  <meta name="description" content="How the private Profile Scout desktop companion handles Pinterest searches, artwork, local storage and optional sharing.">
+  <link rel="canonical" href="https://scout.donkers.cc/companion-privacy">
+  <link rel="icon" href="/focus.svg">
+  <style>
+    @font-face { font-family: Inter; src: url('/inter.woff2') format('woff2'); font-display: swap }
+    * { box-sizing: border-box }
+    body { margin: 0; background: #101415; color: #c9d2d4; font: 16px/1.65 Inter, system-ui, sans-serif; color-scheme: dark }
+    header, main, footer { max-width: 790px; margin: auto; padding: 0 26px }
+    nav, footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; font-size: 14px }
+    nav { padding: 25px 0; border-bottom: 1px solid #303b3d }
+    a { color: #91e6d4; text-underline-offset: 4px }
+    nav a:first-child { display: flex; gap: 10px; align-items: center; color: #fafafa; text-decoration: none; font-weight: 700; font-size: 19px; letter-spacing: -.04em }
+    h1,h2 { color:#f3f8f8; letter-spacing: -.035em; line-height: 1.2; text-wrap: balance }
+    h1 { font-size: clamp(32px, 5vw, 46px); margin: 0 0 20px }
+    h2 { margin: 34px 0 12px; font-size: 22px }
+    p { margin: 10px 0 }
+    .date { color:#93bdb7; margin: 44px 0 12px; font-size: 14px }
+    .intro { color:#deeae7; font-size: 18px; padding-bottom: 24px; border-bottom: 1px solid #303b3d }
+    footer { padding-top: 28px; padding-bottom: 46px; margin-top: 28px }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Project">
+      <a href="/"><img src="/focus.svg" alt="" width="32" height="32">Profile Scout</a>
+      <a href="/#privacy">Website privacy</a>
+    </nav>
+  </header>
+  <main>
+    <p class="date">Effective December 17, 2026</p>
+    <h1>Companion Privacy Policy</h1>
+    <p class="intro">Profile Scout is an independent tool for previewing Discord avatars and banners. This policy covers its private desktop companion, including optional Pinterest features. The public website works without the companion or a Pinterest account.</p>
+    <h2>What stays on your device</h2>
+    <p>The companion indexes saved images and their titles, tags, dimensions, credits and Pin links to find matching artwork. It uses image comparisons and viewed identifiers to reduce repeats. The browser keeps drafts, preferences, favorites and images you choose to save. The companion reads files from the Scout archive and the dedicated inbox. It does not read your browser passwords or Pinterest session cookies.</p>
+    <h2>When you use Pinterest</h2>
+    <p>Searching saved Pins runs locally. Opening a Pinterest search or Pin sends your query or the Pin address to Pinterest in your browser. Your normal browser sign-in applies there.</p>
+    <p>Live API search is optional and requires Pinterest approval. If you enable it, the companion sends the search term, country, page cursor and access token directly to Pinterest. It uses returned Pin identifiers, descriptions, image addresses and dimensions to display results, load further pages, filter duplicates and link to the original Pins. Pinterest’s image service receives requests for previews. The companion does not publish Pins or change your account.</p>
+    <p>A connected API token stays in Windows Credential Manager and goes only to Pinterest’s API. The public Profile Scout server never receives it. Pinterest handles its own service data under its <a href="https://policy.pinterest.com/en/privacy-policy" rel="noreferrer">privacy policy</a>.</p>
+    <h2>Other connections and sharing</h2>
+    <p>Combined search sends your query to the other selected providers directly or through the hosted Profile Scout service. Choose saved Pins alone for local searches without sending the query to those providers. Discord’s image service may supply avatar and cosmetic previews. Network services receive ordinary connection information such as your IP address. Cloudflare hosts the public website and its search and sharing services.</p>
+    <p>Creating a share link uploads an encrypted snapshot of the selected design, including the artwork and any profile details you choose to include. Anyone with the complete link can read and copy it. Links expire after one hour, one day or seven days. Revoking a link cannot remove copies that others already saved. See <a href="/#privacy">website privacy</a> for storage and recovery details.</p>
+    <p>Profile Scout does not sell personal information or use Pinterest data for advertising or model training.</p>
+    <h2>Retention and removal</h2>
+    <p>Live search results stay in memory during use. Browsers may cache image previews. Local artwork and drafts remain until you remove them. In Privacy, revoke any active links before clearing the workshop or browser storage. Delete imported files separately from the inbox. Archive originals are managed in the original collection.</p>
+    <p>Use Disconnect in the local API settings to remove the saved token and stop future API searches. You can also revoke access in Pinterest’s account settings. Disconnecting leaves previously saved artwork and exports on your device.</p>
+    <h2>Questions and requests</h2>
+    <p>Contact the Profile Scout maintainer through the <a href="https://github.com/WillyDonkers/profile-scout/security/advisories/new" rel="noreferrer">private reporting form</a> for privacy or deletion requests. Never include passwords, tokens, login codes or complete share links.</p>
+  </main>
+  <footer><span>Profile Scout</span><a href="https://github.com/WillyDonkers/profile-scout" rel="noreferrer">Public website source ↗</a></footer>
+</body>
+</html>
